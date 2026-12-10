@@ -1,6 +1,6 @@
 // GENERATED FILE - do not edit by hand. Regenerate with scripts/bake.py
 window.TEMPLATE_MANIFEST = {
- "bakedAt": "2026-12-09T10:13:30+00:00",
+ "bakedAt": "2026-12-10T13:33:59+00:00",
  "defaultBranch": "main",
  "entries": {
   "1.21.10": {
